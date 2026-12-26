@@ -1,0 +1,19 @@
+[general]
+name=Layout Checklist
+qgisMinimumVersion=3.40
+qgisMaximumVersion=4.99
+description=Checks a print layout for missing map elements before you export it, such as a title, scale bar, legend and data source.
+about=Layout Checklist looks at a print layout and lists what is missing or worth a second look: map, title, legend, scale bar, projection, north arrow, data source, text size, page edges and export resolution. Double-click a result to select the items in the layout. It never changes your layout and does not use the internet. It was made for students who put maps in assignments and dissertations, and it is useful for anyone who wants a quick check before exporting. The results are prompts, not rules, so follow your own brief first. The code was written with help from an AI assistant and tested in QGIS 3.44 and 4.4.
+version=1.0.0
+author=Jonathan Naylor
+email=jonathnaylor@gmail.com
+homepage=https://github.com/JonathanNaylor/layout-checklist
+repository=https://github.com/JonathanNaylor/layout-checklist
+tracker=https://github.com/JonathanNaylor/layout-checklist/issues
+tags=layout,print layout,cartography,map design,checklist,education,students
+icon=icon.png
+category=Plugins
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+changelog=1.0.0 First release
